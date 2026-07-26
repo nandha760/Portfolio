@@ -1,0 +1,126 @@
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  opacity: 1;
+  transition: opacity .9s ease, visibility .9s ease;
+}
+
+.preloader.hide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.preloader::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at bottom,
+      rgba(214,40,57,.10),
+      transparent 55%),
+    radial-gradient(ellipse at top,
+      rgba(255,255,255,.04),
+      transparent 60%);
+}
+
+.preloader-grain {
+  position: absolute;
+  inset: 0;
+  opacity: .08;
+  background-image:
+  url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.6'/></svg>");
+}
+
+.preloader-word {
+  font-family: "Great Vibes", cursive;
+  color: white;
+  font-size: clamp(4rem,14vw,12rem);
+  line-height: 1;
+  opacity: 0;
+  transform: translateY(24px);
+  animation: apple-hello 1.3s cubic-bezier(.6,0,.2,1) forwards;
+}
+
+@keyframes apple-hello {
+
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  20% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  80% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+}
+
+.preloader-mark {
+  position: absolute;
+  bottom: 8vh;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255,255,255,.4);
+  letter-spacing: .45em;
+  text-transform: uppercase;
+  font-size: .7rem;
+}
+
+.preloader-bar {
+  position: absolute;
+  bottom: 4vh;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(320px,60vw);
+  height: 2px;
+  overflow: hidden;
+  background: rgba(255,255,255,.1);
+}
+
+.preloader-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+  linear-gradient(
+    90deg,
+    transparent,
+    white,
+    #d62839,
+    transparent
+  );
+  animation: sweep 2.6s linear forwards;
+}
+
+@keyframes sweep {
+
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(100%);
+  }
+
+}
+
+body.is-loading {
+  overflow: hidden;
+}
