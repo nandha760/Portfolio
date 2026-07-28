@@ -140,7 +140,7 @@ npm run preview
 **Nanthagopal G**
 
 - 📧 Email: YOUR_EMAIL
-- 💼 LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
+- 💼 LinkedIn: https://linkedin.com/in/nanthagopal-g
 - 💻 GitHub: https://github.com/Nandha760
 
 ---
