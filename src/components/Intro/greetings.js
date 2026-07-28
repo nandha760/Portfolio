@@ -25,13 +25,9 @@ export function initGreeting(preloader, wordEl) {
     "Hello",
     "வணக்கம்",
     "नमस्ते",
-    "Bonjour",
     "Hola",
     "こんにちは",
     "안녕하세요",
-    "你好",
-    "Ciao",
-    "Hello",
   ];
 
   let i = 0;

@@ -1,5 +1,5 @@
 import "./Footer.css";
-
+import logo from "../../logo.webp";
 import {
   FaGithub,
   FaLinkedin,
@@ -21,7 +21,7 @@ export default function Footer() {
           <div className="footer-logo">
 
             <div className="logo-box">
-              NG
+              <img src={logo} alt="N Logo" className="footer-logo-img" />
             </div>
 
             <div>

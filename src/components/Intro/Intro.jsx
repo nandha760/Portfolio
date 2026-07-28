@@ -5,11 +5,9 @@ const greetings = [
   "Hello",
   "வணக்கம்",
   "नमस्ते",
-  "Bonjour",
   "Hola",
   "こんにちは",
   "안녕하세요",
-  "你好",
 ];
 
 export default function Intro({ onComplete }) {

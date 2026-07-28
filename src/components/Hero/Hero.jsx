@@ -1,10 +1,11 @@
 import "./Hero.css";
 import { motion } from "framer-motion";
 import { TypeAnimation } from "react-type-animation";
+import { track } from "@vercel/analytics";
 
 export default function Hero() {
   return (
-    <section className="hero">
+    <section className="hero" id="home">
 
       <div className="hero-glow"></div>
 
@@ -85,20 +86,23 @@ export default function Hero() {
             target="_blank"
             rel="noopener noreferrer"
             className="primary"
+            onClick={() => track("Resume View")}
           >
-              View Resume
+            View Resume
           </a>
           
 
           <button
             className="secondary"
-            onClick={() =>
-            document
-            .getElementById("certifications")
-            .scrollIntoView({ behavior: "smooth" })
-           }
-            >
-             Certification
+            onClick={() => {
+              track("Certification Click");
+
+              document
+                .getElementById("certifications")
+                ?.scrollIntoView({ behavior: "smooth" });
+            }}
+          >
+            Certification
           </button>
 
         </motion.div>

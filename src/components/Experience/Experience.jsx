@@ -53,6 +53,7 @@ const experience = [
     tech:[
         "React",
         "Python",
+        "Django",
         "Cybersecurity"
     ]
 }

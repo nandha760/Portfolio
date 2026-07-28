@@ -33,6 +33,7 @@ export default function Projects() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
+         
             {/* Left Side */}
             <div className="project-image">
               <AnimatePresence mode="wait">

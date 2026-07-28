@@ -1,6 +1,6 @@
 import "./About.css";
 import { motion } from "framer-motion";
-import profile from "../../assets/images/profile.png"; // Replace with your image
+import profile from "../../assets/images/profile.webp"; // Replace with your image
 import {
   FaGraduationCap,
   FaLaptopCode,
@@ -12,23 +12,27 @@ export default function About() {
   return (
     <section className="about" id="about">
 
-      <motion.div
-        className="about-image"
-        initial={{ opacity: 0, x: -80 }}
-        whileInView={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.8 }}
-        viewport={{ once: true }}
-      >
-        <img src={profile} alt="G. Nandha" />
-      </motion.div>
+        <motion.div
+          className="about-image"
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+        >
+         <img
+            src={profile}
+            alt="Nanthagopal G"
+            loading="eager"
+        />
+         </motion.div>
 
-      <motion.div
-        className="about-content"
-        initial={{ opacity: 0, x: 80 }}
-        whileInView={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.8 }}
-        viewport={{ once: true }}
-      >
+        <motion.div
+          className="about-content"
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+        >
 
         <p className="section-title">ABOUT ME</p>
 
