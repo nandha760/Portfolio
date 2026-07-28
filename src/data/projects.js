@@ -31,7 +31,7 @@ const projects = [
     image: "/projects/event.jpg",
     video: "/videos/event-demo.mp4",
 
-    github: "https://github.com/Nandha760/Online-event-movie-booking-system",
+    github: "https://github.com/nandha760/Online-event-movie-booking-system",
 
     technologies: [
       "React",
