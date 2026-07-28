@@ -1,16 +1,154 @@
-# React + Vite
+# 🚀 Nanthagopal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive, and animated developer portfolio built with **React** and **Vite**. It showcases my projects, technical skills, experience, and contact information with a clean UI and smooth animations.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 
 
-## React Compiler
+## 📸 Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Portfolio Preview](public/preview.png)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- Modern responsive design
+- Smooth animations with Framer Motion
+- Dark theme UI
+- Interactive project showcase
+- Demo video support
+- Skills section
+- Experience timeline
+- Contact section
+- Back-to-Top button
+- SEO optimized
+- Fast loading with Vite
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+- React.js
+- Vite
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+
+### Libraries
+
+- Framer Motion
+- React Icons
+
+### Deployment
+
+- Vercel
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+│
+├── components/
+│   ├── About/
+│   ├── BackToTop/
+│   ├── Contact/
+│   ├── Experience/
+│   ├── Footer/
+│   ├── Hero/
+│   ├── Intro/
+│   ├── Navbar/
+│   └── Projects/
+│
+├── data/
+├── assets/
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+```
+
+Go to the project folder
+
+```bash
+cd YOUR_REPOSITORY
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run locally
+
+```bash
+npm run dev
+```
+
+Build for production
+
+```bash
+npm run build
+```
+
+Preview production build
+
+```bash
+npm run preview
+```
+
+---
+
+## 📌 Featured Projects
+
+### 🛡️ AI-Based DDoS Detection System
+
+- Software Defined Networking (SDN)
+- XGBoost Machine Learning
+- Flask
+- React
+- Real-time attack prediction and mitigation
+
+### 🎟️ Online Event Booking System
+
+- React
+- Node.js
+- Express.js
+- MongoDB
+- Authentication
+- Event Management
+- Payment Integration
+
+---
+
+## 📫 Contact
+
+**Nanthagopal G**
+
+- 📧 Email: YOUR_EMAIL
+- 💼 LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
+- 💻 GitHub: https://github.com/Nandha760
+
+---
+
+## ⭐ Support
+
+If you like this project, please give it a ⭐ on GitHub.
+
+---
+
+Made with ❤️ by **Nanthagopal G**
