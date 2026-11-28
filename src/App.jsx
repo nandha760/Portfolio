@@ -1,6 +1,3 @@
-import { useState } from "react";
-
-import Intro from "./components/Intro/Intro";
 import Navbar from "./components/Navbar/Navbar";
 import Hero from "./components/Hero/Hero";
 import About from "./components/About/About";
@@ -13,31 +10,21 @@ import Footer from "./components/Footer/Footer";
 import BackToTop from "./components/BackToTop/BackToTop";
 
 function App() {
-  const [showHome, setShowHome] = useState(false);
-
   return (
     <>
-      {showHome ? (
-        <>
-          <Navbar />
+      <Navbar />
 
-          <main>
-            <Hero />
-            <About />
-            <Skills />
-            <Projects />
-            <Experience />
-            <Certifications />
-            <Contact />
-            <Footer />
-            <BackToTop />
-          </main>
-        </>
-      ) : (
-          <main>
-            <Intro onComplete={() => setShowHome(true)} />
-          </main>
-      )}
+      <main>
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Experience />
+        <Certifications />
+        <Contact />
+        <Footer />
+        <BackToTop />
+      </main>
     </>
   );
 }
